@@ -1,0 +1,5 @@
+model,input,parking_iou,miou,seconds_per_tile
+OneFormer-L,RGB + NIR,0.812,0.865,27.6
+OneFormer-L,RGB,0.81,0.862,15.0
+SegFormer-B5,RGB,0.802,0.859,4.9
+Mask2Former-T,RGB + NIR,0.764,0.829,

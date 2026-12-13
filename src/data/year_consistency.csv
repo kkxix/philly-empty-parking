@@ -1,0 +1,4 @@
+model,mean_consecutive_iou,worst_pair,area_range_ha
+OneFormer-L (RGB + NIR),0.821,0.759,1.024
+OneFormer-L (RGB),0.817,0.763,1.574
+SegFormer-B5 (RGB),0.876,0.817,0.555

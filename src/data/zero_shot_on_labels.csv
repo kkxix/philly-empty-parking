@@ -1,0 +1,9 @@
+model,input,parking_iou,precision,recall
+OneFormer-L,NAIP RGB + NIR,0.642,0.66,0.959
+SegFormer-B5,"City RGB, 15 cm",0.629,0.694,0.871
+OneFormer-L,City RGB + NAIP NIR,0.588,0.596,0.978
+Mask2Former-T,City RGB + NAIP NIR,0.57,0.581,0.968
+OneFormer-L,"City RGB, 15 cm",0.567,0.607,0.897
+Mask2Former-T,NAIP RGB + NIR,0.559,0.57,0.967
+SegFormer-B5,"City RGB, 30 cm",0.55,0.563,0.961
+OneFormer-L,"City RGB, 30 cm",0.549,0.555,0.981
